@@ -1,0 +1,9 @@
+[project]
+name = "gaia-sql-explorer"
+version = "0.1.0"
+description = "Personal SQL practice project using Gaia DR3 stellar catalog data and SQLite."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

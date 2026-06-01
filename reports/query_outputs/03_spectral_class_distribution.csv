@@ -1,0 +1,8 @@
+spectral_class,color_description,short_description,total_stars,percentage_of_catalog
+A,white,White main-sequence stars,18,14.29
+B,blue-white,Hot luminous stars,18,14.29
+F,yellow-white,Moderately hot stars,18,14.29
+G,yellow,Sun-like temperature range,18,14.29
+K,orange,Cooler orange stars,18,14.29
+M,red,Cool red stars,18,14.29
+O,blue,"Very hot, massive stars",18,14.29

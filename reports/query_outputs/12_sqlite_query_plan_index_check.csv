@@ -1,0 +1,3 @@
+id,parent,notused,detail
+5,0,0,SEARCH stars USING INDEX idx_stars_spectral_class (spectral_class=?)
+22,0,0,USE TEMP B-TREE FOR ORDER BY

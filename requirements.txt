@@ -1,0 +1,5 @@
+astroquery>=0.4.7
+astropy>=6.0
+pandas>=2.0
+numpy>=1.24
+pytest>=8.0

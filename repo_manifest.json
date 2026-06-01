@@ -1,0 +1,22 @@
+{
+  "repo_name": "gaia-sql-explorer",
+  "purpose": "SQL and data processing portfolio project using Gaia DR3-style stellar catalog data.",
+  "primary_skills": [
+    "SQL",
+    "SQLite",
+    "Python",
+    "pandas",
+    "data cleaning",
+    "views",
+    "indexes",
+    "CTEs",
+    "window functions"
+  ],
+  "generated_files_ignored": [
+    "data/raw/*.csv",
+    "data/processed/*.csv",
+    "database/*.sqlite",
+    "__pycache__/",
+    "*.pyc"
+  ]
+}
